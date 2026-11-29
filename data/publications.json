@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-28T03:03:32+00:00",
+ "updatedAt": "2026-11-29T01:50:35+00:00",
  "stats": {
   "total": 96,
   "articles": 76,
   "firstAuthor": 23,
-  "citations": 1935,
+  "citations": 1937,
   "since": 2016
  },
  "latest": {
@@ -155,8 +155,8 @@
   "t:clinicalcriteriaforthedefinitionofrefractorysepticshockajointdelphiconsensusfromthesociety": 19,
   "10.1186/s40560-020-00518-4": 67,
   "t:occurrenceandincidencerateofperipheralintravascularcatheterrelatedphlebitisandcomplication": 67,
-  "10.1053/j.jvca.2023.09.037": 36,
-  "t:methylenebluereducesmortalityincriticallyillandperioperativepatientsametaanalysisofrandomi": 36,
+  "10.1053/j.jvca.2023.09.037": 37,
+  "t:methylenebluereducesmortalityincriticallyillandperioperativepatientsametaanalysisofrandomi": 37,
   "10.1186/s13613-021-00969-4": 33,
   "t:theimpactofrelativehypotensiononacutekidneyinjuryprogressionaftercardiacsurgeryamulticente": 33,
   "10.1002/14651858.cd013494.pub2": 33,
@@ -176,10 +176,10 @@
   "10.23736/s0031-0808.23.04986-8": 16,
   "t:beyondthesurvivingsepsiscampaignguidelinesasystematicreviewofinterventionsaffectingmortali": 16,
   "10.1007/s00134-026-08344-2": 15,
+  "10.1053/j.jvca.2024.12.022": 13,
+  "t:theefficacyandsafetyofangiotensiniifortreatmentofvasoplegiaincriticallyillpatientsasystema": 13,
   "10.1097/shk.0000000000002463": 12,
   "t:mechanicalleftventricularunloadingincardiogenicshocktreatedwithvenoarterialextracorporealm": 12,
-  "10.1053/j.jvca.2024.12.022": 12,
-  "t:theefficacyandsafetyofangiotensiniifortreatmentofvasoplegiaincriticallyillpatientsasystema": 12,
   "10.1186/s13054-025-05335-5": 9,
   "t:standardizingpersistentandchroniccriticalillnessimpactofdefinitionsvariabilityonprevalence": 9,
   "10.1213/ane.0000000000007779": 9,
