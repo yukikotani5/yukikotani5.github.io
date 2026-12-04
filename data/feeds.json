@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-03T20:50:58+00:00",
+ "updatedAt": "2026-12-04T10:30:06+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
    "title": "#100 「これ、二人に聞いてみたい」をお便りに ICUトーク100回",
    "url": "https://www.youtube.com/watch?v=IzCgg6EIWCo",
    "thumbnail": "https://i.ytimg.com/vi/IzCgg6EIWCo/mqdefault.jpg",
-   "metric": "226 回再生"
+   "metric": "237 回再生"
   },
   "popular": {
    "label": "よく聴かれている回",
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "セミナーの作り方",
-   "url": "https://voicy.jp/channel/848405/8526145",
-   "date": "2026-12-01",
+   "title": "稀だけど思い入れのある電撃性紫斑病",
+   "url": "https://voicy.jp/channel/848405/8563303",
+   "date": "2026-12-04",
    "metric": null,
    "thumbnail": null
   },
