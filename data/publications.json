@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-11T10:46:33+00:00",
+ "updatedAt": "2026-12-12T10:52:29+00:00",
  "stats": {
   "total": 96,
   "articles": 76,
   "firstAuthor": 23,
-  "citations": 1962,
+  "citations": 1964,
   "since": 2016
  },
  "latest": {
@@ -126,8 +126,8 @@
   "t:continuousvsintermittentmeropenemadministrationincriticallyillpatientswithsepsisthemercyra": 139,
   "10.1186/s13054-023-04431-8": 125,
   "t:propofolandsurvivalanupdatedmetaanalysisofrandomizedclinicaltrials": 125,
-  "10.1186/s40560-025-00776-0": 56,
-  "t:thejapaneseclinicalpracticeguidelinesformanagementofsepsisandsepticshock2024": 56,
+  "10.1186/s40560-025-00776-0": 57,
+  "t:thejapaneseclinicalpracticeguidelinesformanagementofsepsisandsepticshock2024": 57,
   "10.1097/ccm.0000000000007124": 21,
   "t:clinicalcriteriaforthedefinitionofrefractorysepticshockajointdelphiconsensusfromthesociety": 21,
   "10.1007/s00134-026-08344-2": 16,
@@ -135,6 +135,8 @@
   "t:ketamineversusetomidateasaninductionagentfortrachealintubationincriticallyilladultsabayesi": 69,
   "10.1016/j.jcrc.2023.154317": 62,
   "t:etomidateasaninductionagentforendotrachealintubationincriticallyillpatientsametaanalysisof": 62,
+  "10.1186/s13054-024-05123-7": 46,
+  "t:thereninangiotensinaldosteronesysteminsepsisanditsclinicalmodulationwithexogenousangiotens": 46,
   "10.1002/ams2.70037": 29,
   "10.1093/burnst/tkae081": 25,
   "t:haemodynamicmanagementofsepticshock": 25,
@@ -142,8 +144,6 @@
   "t:earlynoninvasiveventilationingeneralwardsforacuterespiratoryfailureaninternationalmulticen": 23,
   "10.1186/s13054-025-05467-8": 23,
   "t:volatilesedationincriticallyilladultsundergoingmechanicalventilationametaanalysisofrandomi": 23,
-  "10.1186/s13054-024-05123-7": 45,
-  "t:thereninangiotensinaldosteronesysteminsepsisanditsclinicalmodulationwithexogenousangiotens": 45,
   "10.1053/j.jvca.2024.08.033": 38,
   "t:aminoacidinfusionforperioperativefunctionalrenalprotectionametaanalysis": 38,
   "10.1186/s13054-024-05212-7": 33,
