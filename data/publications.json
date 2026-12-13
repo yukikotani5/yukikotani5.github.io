@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-12T10:52:29+00:00",
+ "updatedAt": "2026-12-13T08:58:48+00:00",
  "stats": {
   "total": 96,
   "articles": 76,
   "firstAuthor": 23,
-  "citations": 1964,
+  "citations": 1965,
   "since": 2016
  },
  "latest": {
@@ -140,8 +140,8 @@
   "10.1002/ams2.70037": 29,
   "10.1093/burnst/tkae081": 25,
   "t:haemodynamicmanagementofsepticshock": 25,
-  "10.1016/j.bja.2024.11.023": 23,
-  "t:earlynoninvasiveventilationingeneralwardsforacuterespiratoryfailureaninternationalmulticen": 23,
+  "10.1016/j.bja.2024.11.023": 24,
+  "t:earlynoninvasiveventilationingeneralwardsforacuterespiratoryfailureaninternationalmulticen": 24,
   "10.1186/s13054-025-05467-8": 23,
   "t:volatilesedationincriticallyilladultsundergoingmechanicalventilationametaanalysisofrandomi": 23,
   "10.1053/j.jvca.2024.08.033": 38,
@@ -230,10 +230,10 @@
   "t:heterogeneityinametaanalysisrandomizedcontrolledtrialsversusobservationalstudies": 6,
   "10.1186/s13613-022-01073-x": 10,
   "t:aburdenoffluidsodiumandchlorideduetointravenousfluidtherapyinpatientswithrespiratorysuppor": 10,
-  "10.4097/kja.23126": 7,
-  "t:effectsofearlypostoperativeneurocognitivedisordersonclinicallyrelevantoutcomesametaanalysi": 7,
   "10.1016/j.cct.2023.107319": 7,
   "t:highdoseesomeprazoleasanantiinflammatoryagentinsepsisprotocolforarandomizedcontrolledtrial": 7,
+  "10.4097/kja.23126": 7,
+  "t:effectsofearlypostoperativeneurocognitivedisordersonclinicallyrelevantoutcomesametaanalysi": 7,
   "10.1007/s11908-024-00833-z": 5,
   "t:septiccoagulopathypathophysiologydiagnosisandtherapeuticstrategies": 5,
   "10.3389/fmed.2022.965706": 7,
