@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-14T09:19:14+00:00",
+ "updatedAt": "2026-12-15T15:14:11+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "Ten Myths in Sepsis Care (Part 1) | INTENSIVIST × ICU Talk #101 | Full English Edition",
-   "url": "https://www.youtube.com/watch?v=7cnm6pItL5s",
-   "thumbnail": "https://i.ytimg.com/vi/7cnm6pItL5s/mqdefault.jpg",
-   "metric": "130 回再生"
+   "title": "#102 敗血症診療の10の都市伝説【後編】『INTENSIVIST』コラボ",
+   "url": "https://www.youtube.com/watch?v=ouvL37W-9Ag",
+   "thumbnail": "https://i.ytimg.com/vi/ouvL37W-9Ag/mqdefault.jpg",
+   "metric": "5 回再生"
   },
   "popular": {
    "label": "よく聴かれている回",
    "title": "#101敗血症診療の10の都市伝説【前編】『INTENSIVIST』コラボ",
    "url": "https://www.youtube.com/watch?v=48V2n9HJDpg",
    "thumbnail": "https://i.ytimg.com/vi/48V2n9HJDpg/mqdefault.jpg",
-   "metric": "492 回再生"
+   "metric": "530 回再生"
   }
  },
  "note": {
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "ICUでの腎代替療法に関するクリニカル・パール",
-   "url": "https://voicy.jp/channel/848405/8621790",
-   "date": "2026-12-11",
+   "title": "【お便り回答】心房細動のICU退室後フォロー",
+   "url": "https://voicy.jp/channel/848405/8657279",
+   "date": "2026-12-15",
    "metric": null,
    "thumbnail": null
   },
