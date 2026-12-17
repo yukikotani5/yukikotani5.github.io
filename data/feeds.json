@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-16T09:25:09+00:00",
+ "updatedAt": "2026-12-17T01:41:44+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "#102 敗血症診療の10の都市伝説【後編】『INTENSIVIST』コラボ",
-   "url": "https://www.youtube.com/watch?v=ouvL37W-9Ag",
-   "thumbnail": "https://i.ytimg.com/vi/ouvL37W-9Ag/mqdefault.jpg",
-   "metric": "127 回再生"
+   "title": "#47 Low Blood Pressure After Cardiac Surgery: What to Check | ICU Care [Animated Remake]",
+   "url": "https://www.youtube.com/watch?v=QQam8suh3Wo",
+   "thumbnail": "https://i.ytimg.com/vi/QQam8suh3Wo/mqdefault.jpg",
+   "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
    "title": "#101敗血症診療の10の都市伝説【前編】『INTENSIVIST』コラボ",
    "url": "https://www.youtube.com/watch?v=48V2n9HJDpg",
    "thumbnail": "https://i.ytimg.com/vi/48V2n9HJDpg/mqdefault.jpg",
-   "metric": "560 回再生"
+   "metric": "577 回再生"
   }
  },
  "note": {
