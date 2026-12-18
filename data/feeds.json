@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-17T01:41:44+00:00",
+ "updatedAt": "2026-12-18T00:10:38+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "#47 Low Blood Pressure After Cardiac Surgery: What to Check | ICU Care [Animated Remake]",
+   "title": "#47 心臓手術後の低血圧：確認すべきポイント | ICUケア【アニメーション版】",
    "url": "https://www.youtube.com/watch?v=QQam8suh3Wo",
    "thumbnail": "https://i.ytimg.com/vi/QQam8suh3Wo/mqdefault.jpg",
    "metric": null
@@ -13,7 +13,7 @@
    "title": "#101敗血症診療の10の都市伝説【前編】『INTENSIVIST』コラボ",
    "url": "https://www.youtube.com/watch?v=48V2n9HJDpg",
    "thumbnail": "https://i.ytimg.com/vi/48V2n9HJDpg/mqdefault.jpg",
-   "metric": "577 回再生"
+   "metric": "609 回再生"
   }
  },
  "note": {
@@ -37,9 +37,9 @@
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "【お便り回答】心房細動のICU退室後フォロー",
-   "url": "https://voicy.jp/channel/848405/8657279",
-   "date": "2026-12-15",
+   "title": "心外術後のクリニカルパール",
+   "url": "https://voicy.jp/channel/848405/8678796",
+   "date": "2026-12-18",
    "metric": null,
    "thumbnail": null
   },
