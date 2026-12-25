@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-24T01:08:31+00:00",
+ "updatedAt": "2026-12-25T01:03:01+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
    "title": "成人ICUに小児が入院したらどうする？ | ICU Talk #103 | 英語版",
    "url": "https://www.youtube.com/watch?v=Y54Uqsiei5M",
    "thumbnail": "https://i.ytimg.com/vi/Y54Uqsiei5M/mqdefault.jpg",
-   "metric": "38 回再生"
+   "metric": "58 回再生"
   },
   "popular": {
    "label": "よく聴かれている回",
    "title": "#101敗血症診療の10の都市伝説【前編】『INTENSIVIST』コラボ",
    "url": "https://www.youtube.com/watch?v=48V2n9HJDpg",
    "thumbnail": "https://i.ytimg.com/vi/48V2n9HJDpg/mqdefault.jpg",
-   "metric": "688 回再生"
+   "metric": "695 回再生"
   }
  },
  "note": {
@@ -31,15 +31,15 @@
    "url": "https://note.com/yukikotani5/n/n4ebd34dbc84f",
    "thumbnail": "https://assets.st-note.com/production/uploads/images/170708121/rectangle_large_type_2_a56247df82186389ec3fe9ffd878a30e.png?fit=bounds&quality=85&width=1280",
    "date": "2025-01-19",
-   "metric": "スキ 64"
+   "metric": "スキ 63"
   }
  },
  "voicy": {
   "latest": {
    "label": "最新話",
-   "title": "今年私が気になったICU論文5選",
-   "url": "https://voicy.jp/channel/848405/8707278",
-   "date": "2026-12-22",
+   "title": "2026年下半期ICU論文10選のうち、これまで話していない3つ",
+   "url": "https://voicy.jp/channel/848405/8697565",
+   "date": "2026-12-25",
    "metric": null,
    "thumbnail": null
   },
