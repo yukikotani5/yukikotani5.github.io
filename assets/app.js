@@ -136,10 +136,13 @@ function sessionNotice(news) {
     .filter((n) => String(n.date || "") >= today && !DONE.has(n.status))
     .sort((a, b) => String(a.date).localeCompare(String(b.date)))[0];
 
-  const base = "亀田ICUでは<b>毎月オンライン説明会</b>をひらいています。";
+  // 12月のように開かない月があるので「毎月」とは言い切らない（2026-12-28 に本人から）
+  const base = "亀田ICUでは<b>ほぼ毎月オンライン説明会</b>をひらいています。";
   if (!next) {
-    // 日程が未定でも「やっている」ことは伝え続ける。行き先として X を案内する
-    return base + "次回の日程は、ここと"
+    // 日程が未定でも「やっている」ことは伝え続ける。行き先として X を案内する。
+    // 休む月や次に開く月が決まっているときは news.json の session.note に書く
+    const note = news.session && news.session.note ? esc(news.session.note) : "";
+    return base + note + "日程が決まりましたら、ここと"
       + `<a href="${SESSION_X}" ${EXT}>亀田ICUのX</a>でお知らせします。`;
   }
   // 時刻は任意。入っていれば「10月29日（木）20:00〜」と続ける
