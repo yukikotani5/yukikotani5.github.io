@@ -7,3 +7,6 @@ preview.html
 .DS_Store
 __pycache__/
 *.pyc
+
+# 手元だけの資料（公開しない）
+outputs/
