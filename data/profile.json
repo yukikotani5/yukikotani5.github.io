@@ -31,7 +31,7 @@
   },
   {
    "label": "ポッドキャスト",
-   "detail": "「ICUトーク」毎週配信／「小谷祐樹とICU」毎日配信"
+   "detail": "「ICUトーク」毎週配信／「集中治療医の、もうちょい話したい」毎週配信"
   }
  ],
  "career": [
@@ -123,10 +123,20 @@
   {
    "id": "voicy",
    "name": "Voicy",
-   "handle": "小谷祐樹とICU",
+   "handle": "集中治療医の、もうちょい話したい",
    "url": "https://voicy.jp/channel/848405",
-   "desc": "Voicyでのひとりポッドキャスト。毎日配信しています。",
-   "primary": true
+   "desc": "ひとりで話すポッドキャスト。毎週配信しています。SpotifyやApple Podcastsでも聴けます。",
+   "primary": true,
+   "also": [
+    {
+     "name": "Spotify",
+     "url": "https://open.spotify.com/show/6ntUk5UmWGhs7tqYSqCwZ7"
+    },
+    {
+     "name": "Apple Podcasts",
+     "url": "https://podcasts.apple.com/jp/podcast/id6852728660"
+    }
+   ]
   },
   {
    "id": "note",

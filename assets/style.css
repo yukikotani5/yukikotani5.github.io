@@ -346,6 +346,11 @@ input,select,textarea{font:inherit;color:inherit}
   color:var(--accent-2);text-decoration:none;white-space:nowrap;
   padding:5px 2px;margin:-5px -2px}
 .chan-link:hover{text-decoration:underline}
+/* 名前が長い番組は、名前を1段目いっぱいに出し、リンクは2段目の右に置く
+   （高さは変わらないので、3枚の区切り線がそろう） */
+.chan-head.is-long .chan-name{grid-column:1 / -1;word-break:keep-all}
+.chan-head.is-long .chan-links{grid-row:2}
+.chan-also{font-size:12.5px;color:var(--muted);margin:2px 0 0;line-height:1.9}
 
 .ch-card{
   display:grid;grid-template-columns:auto 1fr;grid-template-areas:"thumb label" "thumb title" "thumb meta";

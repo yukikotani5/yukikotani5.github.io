@@ -42,8 +42,8 @@ PERSONAL_LINKS = ["x", "note", "researchmap", "orcid", "facebook", "instagram"]
 PODCASTS = [
     {"name": "ICUトーク", "main": "youtube", "also": ["spotify", "amazonmusic", "pody"],
      "description": "集中治療について話すポッドキャスト。毎週配信しています。"},
-    {"name": "小谷祐樹とICU", "main": "voicy", "also": [],
-     "description": "Voicyでのひとりポッドキャスト。毎日配信しています。"},
+    {"name": "集中治療医の、もうちょい話したい", "main": "voicy", "also": [],
+     "description": "ひとりで話すポッドキャスト。毎週配信しています。旧番組名は「小谷祐樹とICU」。"},
 ]
 
 PERSON_ID = SITE + "#person"
@@ -148,6 +148,8 @@ def build(p):
             "author": {"@id": PERSON_ID},
         }
         also = [by_id[a]["url"] for a in pod["also"] if a in by_id]
+        # 同じ番組のほかの置き場所（profile.json のリンクに付けた also）
+        also += [a["url"] for a in by_id[pod["main"]].get("also", [])]
         if also:
             node["sameAs"] = also
         graph.append(node)

@@ -335,8 +335,10 @@ function renderChannels(profile, feeds) {
       items: [feeds?.youtube?.latest, feeds?.youtube?.popular],
     },
     {
-      id: "voicy", name: "小谷祐樹とICU", note: "毎日配信 · Voicy",
+      id: "voicy", name: "集中治療医の、もうちょい話したい", note: "毎週配信 · Voicy",
       url: link("voicy").url || profile.voicy?.channelUrl,
+      // 同じ番組を Spotify と Apple Podcasts にも出している
+      also: link("voicy").also,
       // feeds が本線。取得に失敗した場合に備えて profile 側も見る
       items: [feeds?.voicy?.latest || profile.voicy?.latest,
               feeds?.voicy?.popular || profile.voicy?.popular],
@@ -364,7 +366,7 @@ function renderChannels(profile, feeds) {
   $("#channels").innerHTML = channels.map((c) => {
     const body = c.items.map(card).filter(Boolean).join("");
     return `<section class="chan">
-      <header class="chan-head">
+      <header class="chan-head${c.name.length > 10 ? " is-long" : ""}">
         <h3 class="chan-name">${dot(c.id)}${esc(c.name)}</h3>
         <p class="chan-note">${esc(c.note)}</p>
         <div class="chan-links">
@@ -373,6 +375,8 @@ function renderChannels(profile, feeds) {
         </div>
       </header>
       ${body || `<p class="empty">うまく読み込めませんでした。</p>`}
+      ${c.also?.length ? `<p class="chan-also">${c.also.map((a) =>
+        `<a class="chan-link" href="${esc(a.url)}" ${EXT}>${esc(a.name)}</a>`).join("・")}でも聴けます</p>` : ""}
     </section>`;
   }).join("");
 }
