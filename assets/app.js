@@ -339,6 +339,8 @@ function renderChannels(profile, feeds) {
     },
     {
       id: "voicy", name: "集中治療医の、もうちょい話したい", note: "毎週配信 · Voicy",
+      // 番組ロゴ。名前の横の小さな丸の代わりに置く（2026-12-28 に決まった表紙）
+      logo: "assets/pod-mouchoi.png",
       url: link("voicy").url || profile.voicy?.channelUrl,
       // 同じ番組を Spotify と Apple Podcasts にも出している
       also: link("voicy").also,
@@ -370,7 +372,9 @@ function renderChannels(profile, feeds) {
     const body = c.items.map(card).filter(Boolean).join("");
     return `<section class="chan">
       <header class="chan-head${c.name.length > 10 ? " is-long" : ""}">
-        <h3 class="chan-name">${dot(c.id)}${esc(c.name)}</h3>
+        <h3 class="chan-name">${c.logo
+          ? `<img class="chan-logo" src="${esc(c.logo)}" alt="" width="38" height="38" loading="lazy">`
+          : dot(c.id)}${esc(c.name)}</h3>
         <p class="chan-note">${esc(c.note)}</p>
         <div class="chan-links">
           ${c.url ? `<a class="chan-link" href="${esc(c.url)}" ${EXT}>すべて見る →</a>` : ""}
