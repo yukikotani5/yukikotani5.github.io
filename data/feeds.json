@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-29T04:28:32+00:00",
+ "updatedAt": "2026-12-30T01:45:25+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
-   "title": "成人ICUに小児が入院したらどうする？ | ICU Talk #103 | 英語版",
-   "url": "https://www.youtube.com/watch?v=Y54Uqsiei5M",
-   "thumbnail": "https://i.ytimg.com/vi/Y54Uqsiei5M/mqdefault.jpg",
-   "metric": "104 回再生"
+   "title": "ICUリハビリテーション：医師が求めるものとは？ | ICU Talk #104 | 英語版",
+   "url": "https://www.youtube.com/watch?v=jc5Ybgk-EiY",
+   "thumbnail": "https://i.ytimg.com/vi/jc5Ybgk-EiY/mqdefault.jpg",
+   "metric": null
   },
   "popular": {
    "label": "よく聴かれている回",
    "title": "#101敗血症診療の10の都市伝説【前編】『INTENSIVIST』コラボ",
    "url": "https://www.youtube.com/watch?v=48V2n9HJDpg",
    "thumbnail": "https://i.ytimg.com/vi/48V2n9HJDpg/mqdefault.jpg",
-   "metric": "723 回再生"
+   "metric": "734 回再生"
   }
  },
  "note": {
@@ -45,7 +45,7 @@
   },
   "popular": {
    "label": "よく聴かれている話",
-   "title": "古くて新しいメイロン®︎",
+   "title": "#2 古くて新しいメイロン®︎",
    "url": "https://voicy.jp/channel/848405/7117573",
    "date": "2025-09-26",
    "metric": "449 回再生",
