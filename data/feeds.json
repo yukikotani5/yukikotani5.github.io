@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-30T01:45:25+00:00",
+ "updatedAt": "2026-12-31T01:29:14+00:00",
  "youtube": {
   "latest": {
    "label": "最新回",
    "title": "ICUリハビリテーション：医師が求めるものとは？ | ICU Talk #104 | 英語版",
    "url": "https://www.youtube.com/watch?v=jc5Ybgk-EiY",
    "thumbnail": "https://i.ytimg.com/vi/jc5Ybgk-EiY/mqdefault.jpg",
-   "metric": null
+   "metric": "33 回再生"
   },
   "popular": {
    "label": "よく聴かれている回",
    "title": "#101敗血症診療の10の都市伝説【前編】『INTENSIVIST』コラボ",
    "url": "https://www.youtube.com/watch?v=48V2n9HJDpg",
    "thumbnail": "https://i.ytimg.com/vi/48V2n9HJDpg/mqdefault.jpg",
-   "metric": "734 回再生"
+   "metric": "740 回再生"
   }
  },
  "note": {
