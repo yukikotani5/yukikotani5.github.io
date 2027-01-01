@@ -398,6 +398,7 @@ python3 scripts/fill_pages.py --dry   # 何が埋まるか見るだけ
 ```
 kotani-portfolio/
 ├── index.html                  ← 本番のページ
+├── CLAUDE.md                   ← Claude への任せ方（何を聞き、何を聞かずに進めるか）
 ├── assets/
 │   ├── style.css
 │   ├── app.js                  ← フォームのキーはここ
@@ -497,7 +498,7 @@ GoatCounter の `end` は**その日を含みません**。`stats.py` は内部�
 - `lastmod` は **data/ にある一番新しい日付**です。「今日」は入れていません。
   中身が変わっていない日も更新扱いになると毎日コミットが増え、
   sitemap 自体も検索エンジンに信用されなくなるためです
-- `robots.txt` は手で書いた固定ファイルです。`README.md` だけ検索結果から外しています
+- `robots.txt` は手で書いた固定ファイルです。`README.md` と `CLAUDE.md` だけ検索結果から外しています
 
 ### 構造化データ（JSON-LD）
 
