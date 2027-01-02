@@ -1,10 +1,10 @@
 {
- "updatedAt": "2027-01-02T01:48:32+00:00",
+ "updatedAt": "2027-01-02T11:29:34+00:00",
  "stats": {
   "total": 96,
   "articles": 76,
   "firstAuthor": 23,
-  "citations": 2050,
+  "citations": 2052,
   "since": 2016
  },
  "latest": {
@@ -160,8 +160,8 @@
   "t:intravenousaminoacidforkidneyprotectioncurrentunderstandingandfutureperspectives": 30,
   "10.1186/s40560-026-00866-7": 2,
   "t:fentanylasaninductionagentfortrachealintubationincriticallyillpatientsasystematicreviewand": 2,
-  "10.1053/j.jvca.2023.02.045": 35,
-  "t:delnidocardioplegiainadultcardiacsurgerymetaanalysisofrandomizedclinicaltrials": 35,
+  "10.1053/j.jvca.2023.02.045": 36,
+  "t:delnidocardioplegiainadultcardiacsurgerymetaanalysisofrandomizedclinicaltrials": 36,
   "10.1186/s13054-023-04755-5": 35,
   "t:positivesinglecenterrandomizedtrialsandsubsequentmulticenterrandomizedtrialsincriticallyil": 35,
   "10.1159/000539363": 25,
@@ -196,8 +196,8 @@
   "t:beyondthesurvivingsepsiscampaignguidelinesasystematicreviewofinterventionsaffectingmortali": 20,
   "10.1213/ane.0000000000006682": 20,
   "t:reninasaprognosticmarkerinintensivecareandperioperativesettingsascopingreview": 20,
-  "10.1097/shk.0000000000002463": 14,
-  "t:mechanicalleftventricularunloadingincardiogenicshocktreatedwithvenoarterialextracorporealm": 14,
+  "10.1097/shk.0000000000002463": 15,
+  "t:mechanicalleftventricularunloadingincardiogenicshocktreatedwithvenoarterialextracorporealm": 15,
   "10.1053/j.jvca.2024.12.022": 14,
   "t:theefficacyandsafetyofangiotensiniifortreatmentofvasoplegiaincriticallyillpatientsasystema": 14,
   "10.1093/cid/ciaf260": 6,
