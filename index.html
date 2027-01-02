@@ -117,6 +117,7 @@
         "@id": "https://yukikotani5.github.io/#person"
       },
       "sameAs": [
+        "https://pody.jp/player/mM3Wxjd4MXgQdW5s6f3j",
         "https://open.spotify.com/show/6ntUk5UmWGhs7tqYSqCwZ7",
         "https://podcasts.apple.com/jp/podcast/id6852728660",
         "https://music.amazon.co.jp/podcasts/3c1d4495-c275-42e5-af7f-6bfe2b8e2d17"
@@ -144,7 +145,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/style.css?v=20261229132814">
+<link rel="stylesheet" href="assets/style.css?v=20270102202922">
 </head>
 <body>
 
@@ -242,6 +243,8 @@
       <span class="auto-badge" title="ICUトークとnoteは毎日自動で最新になります">自動更新</span>
     </p>
     <div class="chan-grid" id="channels"><p class="loading">読み込み中…</p></div>
+    <!-- 放送を記事にしたもの（pody）。data/articles.json が空なら何も出ない -->
+    <div id="podyArticles"></div>
   </div>
 </section>
 
@@ -377,6 +380,6 @@
      読み込みは非同期なので表示速度に影響しません。 -->
 <script data-goatcounter="https://yukikotani5.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
-<script src="assets/app.js?v=20261229132814"></script>
+<script src="assets/app.js?v=20270102202922"></script>
 </body>
 </html>

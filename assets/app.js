@@ -342,6 +342,9 @@ function renderChannels(profile, feeds) {
       // 番組ロゴ。名前の横の小さな丸の代わりに置く（2026-12-28 に決まった表紙）
       logo: "assets/pod-mouchoi.png",
       url: link("voicy").url || profile.voicy?.channelUrl,
+      // こちらも pody で記事として読める（ICUトークと同じ扱い）
+      extra: link("pody-mouchoi").url
+        && { url: link("pody-mouchoi").url, label: "記事で読む →" },
       // 同じ番組を Spotify と Apple Podcasts にも出している
       also: link("voicy").also,
       // feeds が本線。取得に失敗した場合に備えて profile 側も見る
@@ -386,6 +389,33 @@ function renderChannels(profile, feeds) {
         `<a class="chan-link" href="${esc(a.url)}" ${EXT}>${esc(a.name)}</a>`).join("・")}でも聴けます</p>` : ""}
     </section>`;
   }).join("");
+}
+
+/* ─────────────────── 放送を記事にしたもの（pody） ───────────────────
+   聴く時間がない人・あとから検索して探したい人のための入口。
+   data/articles.json の items を、書いた順にそのまま出す（順位ではない）。 */
+function renderPodyArticles(d) {
+  const host = $("#podyArticles");
+  if (!host) return;
+  const items = (d?.items || []).filter((a) => a && a.url && a.title);
+  // 1本もなければ、見出しごと出さない。空の枠を残すと、
+  // 「あるはずのものが読み込めなかった」ように見える
+  if (!items.length) { host.innerHTML = ""; return; }
+
+  const all = d?.source?.programUrl;
+  host.innerHTML = `<section class="arts">
+    <header class="arts-head">
+      <h3 class="arts-title">放送を、記事で読む</h3>
+      <p class="arts-note">よく聴かれている回を記事にしました。${
+        all ? `<a class="chan-link" href="${esc(all)}" ${EXT}>すべて見る →</a>` : ""}</p>
+    </header>
+    <div class="arts-grid">${items.map((a) => `
+      <a class="art-card" href="${esc(a.url)}" ${EXT}>
+        <span class="art-label">${a.no ? `#${esc(a.no)}` : ""}${
+          a.no && a.topic ? " · " : ""}${esc(a.topic || "")}</span>
+        <span class="art-title">${esc(a.title)}</span>
+      </a>`).join("")}</div>
+  </section>`;
 }
 
 /* ───────────────────────── 研究業績（被引用トップ5） ───────────────────────── */
@@ -645,7 +675,7 @@ function initForm() {
   initNav(); initForm();
 
   const settle = (p) => p.then((v) => ({ ok: true, v })).catch((e) => { console.warn(e); return { ok: false }; });
-  const [prof, pubs, feeds, media, writings, talks, news] = await Promise.all([
+  const [prof, pubs, feeds, media, writings, talks, news, articles] = await Promise.all([
     settle(jget("data/profile.json")),
     settle(jget("data/publications.json")),
     settle(jget("data/feeds.json")),
@@ -653,6 +683,7 @@ function initForm() {
     settle(jget("data/writings.json")),
     settle(jget("data/talks.json")),
     settle(jget("data/news.json")),
+    settle(jget("data/articles.json")),
   ]);
 
   if (prof.ok) renderProfile(prof.v, news.ok ? news.v : {});
@@ -662,6 +693,7 @@ function initForm() {
   renderNews(news.ok ? news.v : {}, writings.ok ? writings.v : {},
              talks.ok ? talks.v : {}, media.ok ? media.v : {});
   renderChannels(prof.ok ? prof.v : {}, feeds.ok ? feeds.v : {});
+  renderPodyArticles(articles.ok ? articles.v : {});
 
   if (pubs.ok) {
     renderResearch(pubs.v);

@@ -42,7 +42,7 @@ PERSONAL_LINKS = ["x", "note", "researchmap", "orcid", "facebook", "instagram"]
 PODCASTS = [
     {"name": "ICUトーク", "main": "youtube", "also": ["spotify", "amazonmusic", "pody"],
      "description": "集中治療について話すポッドキャスト。毎週配信しています。"},
-    {"name": "集中治療医の、もうちょい話したい", "main": "voicy", "also": [],
+    {"name": "集中治療医の、もうちょい話したい", "main": "voicy", "also": ["pody-mouchoi"],
      "description": "ひとりで話すポッドキャスト。毎週配信しています。旧番組名は「小谷祐樹とICU」。"},
 ]
 
